@@ -1,4 +1,4 @@
-"""Entrypoint for One Egg, One Seriously Upgraded Breakfast bounty. Writes the chosen entry text to entry.txt and stdout."""
+"""Entrypoint for the upgraded egg breakfast bounty. Writes the chosen line to entry.txt."""
 
 from pathlib import Path
 import os
